@@ -1,0 +1,23 @@
+<html>
+<head>
+<title>Gallery</title>
+<link rel="stylesheet" href="href.css">
+</head>
+<body>
+
+<h2>CS25110's Image Gallery</h2>
+
+<div class="gallery">
+<img src="https://img.freepik.com/premium-vector/very-scary-illustration-ghost-halloween-creepy_295116-301.jpg?w=2000" alt="Image 1">
+
+<img src="https://i.pinimg.com/474x/79/54/22/795422d6bd83a6bca8eebf4dc8ee426d.jpg" alt="Image 2">
+
+<img src="https://static.vecteezy.com/system/resources/previews/026/974/961/large_2x/very-cute-puppy-dachshund-in-nature-national-geography-wide-life-animals-ai-generated-photo.jpg" alt="Image 3">
+
+<img src="https://i.pinimg.com/originals/f3/75/a4/f375a428a9d01973b3bbdcbd58dcd6fb.jpg" alt="Image 4">
+
+<img src="https://wallpapers.com/images/hd/really-funny-pictures-vsjsgu4mm5y4vufy.jpg" alt="Image 5">
+</div>
+
+</body>
+</html>
